@@ -7,8 +7,8 @@ datasources:
     url: http://influxdb:8086
     jsonData:
       version: Flux
-      organization: some_org
-      defaultBucket: some_data
+      organization: Diospi-Suyana
+      defaultBucket: telemetry
       tlsSkipVerify: true
     secureJsonData:
-      token: 4eYvsu8wZCJ6tKuE2sxvFHkvYFwSMVK0011hEEiojvejzpSaij86vYQomN_12au6eK-2MZ6Knr-Sax201y70w==
+      token: gl4p9p0fr4h4rdszVJ_p-QHwxHdhc4zkMb5rjWyh5Sti9S_FgLfkvg-z20CqBRSUpesWseGCnRGLlSTQq34BFQ==
